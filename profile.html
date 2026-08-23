@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SafeLink | Safety Profile</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">✚</span>
+            <span>SafeLink</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="emergency.html">Emergency</a>
+            <a href="profile.html" class="active">Safety Profile</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Safety Profile Section -->
+    <main class="profile-container">
+
+        <div class="profile-header">
+            <span class="profile-icon">🛡️</span>
+
+            <h1>Personal Safety Profile</h1>
+
+            <p>
+                Keep your important emergency information ready when you need it most.
+            </p>
+        </div>
+
+
+        <!-- Profile Form -->
+        <form id="safetyProfileForm" class="profile-form">
+
+            <div class="form-section">
+
+                <h2>👤 Personal Information</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bloodGroup">Blood Group</label>
+
+                        <select id="bloodGroup" required>
+                            <option value="">Select blood group</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Emergency Contact -->
+            <div class="form-section">
+
+                <h2>📞 Emergency Contact</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="contactName">Contact Name</label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Emergency contact name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactNumber">Contact Number</label>
+
+                        <input
+                            type="tel"
+                            id="contactNumber"
+                            placeholder="Enter phone number"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Medical Information -->
+            <div class="form-section">
+
+                <h2>⚠️ Medical Information</h2>
+
+                <div class="form-group">
+
+                    <label for="allergies">Allergies</label>
+
+                    <input
+                        type="text"
+                        id="allergies"
+                        placeholder="Example: Dust, peanuts, medicines"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="medicalInfo">Important Medical Information</label>
+
+                    <textarea
+                        id="medicalInfo"
+                        rows="4"
+                        placeholder="Enter any important medical information"
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Address -->
+            <div class="form-section">
+
+                <h2>🏠 Address</h2>
+
+                <div class="form-group">
+
+                    <label for="address">Home Address</label>
+
+                    <textarea
+                        id="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Additional Notes -->
+            <div class="form-section">
+
+                <h2>📝 Additional Emergency Notes</h2>
+
+                <div class="form-group">
+
+                    <textarea
+                        id="emergencyNotes"
+                        rows="4"
+                        placeholder="Add any other information that rescuers should know"
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Save Button -->
+            <div class="form-actions">
+
+                <button type="submit" class="save-btn">
+                    💾 Save Safety Profile
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Clear
+                </button>
+
+            </div>
+
+        </form>
+
+
+        <!-- Success Message -->
+       <div id="profileSuccess" class="success-message" style="display: none;">
+
+    <span>✓</span>
+
+    <div>
+        <strong>Profile Saved Successfully!</strong>
+
+        <p>
+            Your emergency information has been saved on this device.
+        </p>
+    </div>
+
+</div>
+
+    </main>
+
+
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

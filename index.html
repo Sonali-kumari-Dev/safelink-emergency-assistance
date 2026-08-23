@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SafeLink | Emergency Assistance</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+         NAVIGATION
+    =========================================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <span class="logo-icon">✚</span>
+
+            <span>SafeLink</span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="#home">Home</a>
+
+            <a href="#contacts">Contacts</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#info">My Information</a>
+            <a href="profile.html">🛡️ Safety Profile</a>
+          
+
+        </nav>
+
+
+        <button
+            class="nav-emergency"
+            id="navEmergencyBtn"
+        >
+
+            🚨 Emergency
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main>
+
+
+        <!-- ======================================
+             HERO SECTION
+        ======================================= -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="hero-text">
+
+
+                <span class="status-badge">
+
+                    ● Safety System Active
+
+                </span>
+
+
+                <h1>
+
+                    Your safety,<br>
+
+                    <span>one tap away.</span>
+
+                </h1>
+
+
+                <p>
+
+                    Quickly access your emergency contacts,
+                    location and essential safety services
+                    when you need them most.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+
+                    <button
+                        class="emergency-btn"
+                        id="emergencyBtn"
+                    >
+
+                        <span>🚨</span>
+
+                        <div>
+
+                            <strong>
+                                EMERGENCY
+                            </strong>
+
+                            <small>
+                                Activate Emergency Mode
+                            </small>
+
+                        </div>
+
+                    </button>
+
+
+                    <button
+                        class="location-btn"
+                        id="locationBtn"
+                    >
+
+                        📍 Get My Location
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Safety Card -->
+
+            <div class="safety-card">
+
+                <div class="shield">
+                    🛡️
+                </div>
+
+
+                <h3>
+                    You're Prepared
+                </h3>
+
+
+                <p>
+
+                    Your emergency information is
+                    stored securely on this device.
+
+                </p>
+
+
+                <div class="location-status">
+
+                    <span class="status-dot"></span>
+
+
+                    <div>
+
+                        <strong>
+                            Location
+                        </strong>
+
+                        <small id="locationStatus">
+                            Not detected yet
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ======================================
+             QUICK ACTIONS
+        ======================================= -->
+
+        <section class="section">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        QUICK ACTIONS
+                    </span>
+
+                    <h2>
+                        Get help quickly
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="quick-grid">
+
+
+                <div
+                    class="action-card"
+                    id="callPolice"
+                >
+
+                    <div class="action-icon">
+                        🚔
+                    </div>
+
+                    <h3>
+                        Police
+                    </h3>
+
+                    <p>
+                        Contact emergency police services
+                    </p>
+
+                    <span class="action-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+
+                <div
+                    class="action-card"
+                    id="callAmbulance"
+                >
+
+                    <div class="action-icon">
+                        🚑
+                    </div>
+
+                    <h3>
+                        Ambulance
+                    </h3>
+
+                    <p>
+                        Get immediate medical assistance
+                    </p>
+
+                    <span class="action-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+
+                <div
+                    class="action-card"
+                    id="shareLocation"
+                >
+
+                    <div class="action-icon">
+                        📍
+                    </div>
+
+                    <h3>
+                        Share Location
+                    </h3>
+
+                    <p>
+                        Share your current location
+                    </p>
+
+                    <span class="action-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+
+                <div
+                    class="action-card"
+                    id="openMap"
+                >
+
+                    <div class="action-icon">
+                        🗺️
+                    </div>
+
+                    <h3>
+                        Open Map
+                    </h3>
+
+                    <p>
+                        View your current position
+                    </p>
+
+                    <span class="action-arrow">
+                        →
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             EMERGENCY CONTACTS
+        ======================================= -->
+
+        <section
+            class="section"
+            id="contacts"
+        >
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        TRUSTED PEOPLE
+                    </span>
+
+                    <h2>
+                        Emergency Contacts
+                    </h2>
+
+                </div>
+
+
+                <button
+                    class="add-btn"
+                    id="addContactBtn"
+                >
+
+                    + Add Contact
+
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="contacts-container"
+                id="contactsContainer"
+            >
+
+                <div class="empty-contacts">
+
+                    <div>
+                        👥
+                    </div>
+
+                    <h3>
+                        No emergency contacts yet
+                    </h3>
+
+                    <p>
+
+                        Add trusted people who can be contacted
+                        during an emergency.
+
+                    </p>
+
+
+                    <button
+                        class="secondary-btn"
+                        id="addFirstContact"
+                    >
+
+                        Add Your First Contact
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             EMERGENCY SERVICES
+        ======================================= -->
+
+        <section
+            class="section"
+            id="services"
+        >
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        ESSENTIAL SERVICES
+                    </span>
+
+                    <h2>
+                        Emergency Services
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="services-grid">
+
+
+                <div class="service-card">
+
+                    <span>
+                        🚔
+                    </span>
+
+                    <div>
+
+                        <h3>
+                            Police
+                        </h3>
+
+                        <p>
+                            Emergency assistance
+                        </p>
+
+                    </div>
+
+                    <a href="tel:112">
+                        Call
+                    </a>
+
+                </div>
+
+
+
+                <div class="service-card">
+
+                    <span>
+                        🚑
+                    </span>
+
+                    <div>
+
+                        <h3>
+                            Ambulance
+                        </h3>
+
+                        <p>
+                            Medical emergency
+                        </p>
+
+                    </div>
+
+                    <a href="tel:112">
+                        Call
+                    </a>
+
+                </div>
+
+
+
+                <div class="service-card">
+
+                    <span>
+                        🔥
+                    </span>
+
+                    <div>
+
+                        <h3>
+                            Fire & Rescue
+                        </h3>
+
+                        <p>
+                            Fire emergency
+                        </p>
+
+                    </div>
+
+                    <a href="tel:112">
+                        Call
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             PERSONAL INFORMATION
+        ======================================= -->
+
+        <section
+            class="section info-section"
+            id="info"
+        >
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        EMERGENCY PROFILE
+                    </span>
+
+                    <h2>
+                        My Information
+                    </h2>
+
+                </div>
+
+
+                <button
+                    class="add-btn"
+                    id="editInfoBtn"
+                >
+
+                    Edit Information
+
+                </button>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+
+                <div class="info-item">
+
+                    <span>
+                        👤
+                    </span>
+
+                    <div>
+
+                        <small>
+                            Name
+                        </small>
+
+                        <strong id="userName">
+                            Not added
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="info-item">
+
+                    <span>
+                        🩸
+                    </span>
+
+                    <div>
+
+                        <small>
+                            Blood Group
+                        </small>
+
+                        <strong id="bloodGroup">
+                            Not added
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="info-item">
+
+                    <span>
+                        ⚠️
+                    </span>
+
+                    <div>
+
+                        <small>
+                            Important Information
+                        </small>
+
+                        <strong id="medicalInfo">
+                            Not added
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer>
+
+
+        <div class="footer-logo">
+
+            ✚ SafeLink
+
+        </div>
+
+
+        <p>
+
+            Designed for quick access to emergency assistance.
+
+        </p>
+
+
+        <small>
+
+            SafeLink is a personal safety tool and does not replace
+            official emergency services.
+
+        </small>
+
+
+    </footer>
+
+
+
+    <!-- ==========================================
+         ADD CONTACT MODAL
+    =========================================== -->
+
+    <div
+        class="modal-overlay"
+        id="contactModal"
+    >
+
+
+        <div class="modal">
+
+
+            <button
+                class="close-modal"
+                id="closeModal"
+            >
+
+                ×
+
+            </button>
+
+
+            <h2>
+                Add Emergency Contact
+            </h2>
+
+
+            <p>
+                Add someone you trust.
+            </p>
+
+
+            <form id="contactForm">
+
+
+                <label for="contactName">
+                    Name
+                </label>
+
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Enter contact name"
+                    required
+                >
+
+
+                <label for="contactPhone">
+                    Phone Number
+                </label>
+
+
+                <input
+                    type="tel"
+                    id="contactPhone"
+                    placeholder="Enter phone number"
+                    required
+                >
+
+
+                <button
+                    type="submit"
+                    class="save-btn"
+                >
+
+                    Save Contact
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==========================================
+         EMERGENCY MODE
+         
+         IMPORTANT:
+         This MUST appear BEFORE app.js
+    =========================================== -->
+
+    <div
+        class="emergency-overlay"
+        id="emergencyOverlay"
+    >
+
+
+        <div class="emergency-panel">
+
+
+            <!-- Emergency Header -->
+
+            <div class="emergency-header">
+
+
+                <div class="emergency-warning">
+
+                    🚨
+
+                </div>
+
+
+                <div>
+
+                    <span class="emergency-label">
+
+                        EMERGENCY MODE ACTIVE
+
+                    </span>
+
+
+                    <h2>
+
+                        Stay calm. Get help.
+
+                    </h2>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Location Status -->
+
+            <div class="emergency-status">
+                <!-- ==========================================
+     SAFETY PROFILE SUMMARY
+========================================== -->
+
+<div class="emergency-profile-summary">
+
+    <div class="emergency-section-title">
+        <span>SAFETY INFORMATION</span>
+        <small>Emergency ready</small>
+    </div>
+
+    <div class="emergency-profile-grid">
+
+        <div class="emergency-profile-item">
+
+            <span>👤</span>
+
+            <div>
+                <small>Name</small>
+                <strong id="emergencyProfileName">
+                    Not added
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="emergency-profile-item">
+
+            <span>🩸</span>
+
+            <div>
+                <small>Blood Group</small>
+                <strong id="emergencyProfileBlood">
+                    Not added
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="emergency-profile-item">
+
+            <span>⚠️</span>
+
+            <div>
+                <small>Medical Information</small>
+                <strong id="emergencyProfileMedical">
+                    Not added
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="emergency-profile-item">
+
+            <span>💊</span>
+
+            <div>
+                <small>Allergies</small>
+                <strong id="emergencyProfileAllergies">
+                    None added
+                </strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+                <div class="emergency-pulse"></div>
+
+
+                <div>
+
+                    <strong>
+                        Emergency assistance ready
+                    </strong>
+
+
+                    <p id="emergencyLocationStatus">
+
+                        Detecting your location...
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Emergency Actions -->
+
+            <div class="emergency-actions">
+
+
+                <!-- Call Emergency Services -->
+
+                <a
+                    href="tel:112"
+                    class="emergency-action call-emergency"
+                >
+
+                    <span>
+                        📞
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Call Emergency Services
+                        </strong>
+
+                        <small>
+                            112 — Emergency Response
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Share Location -->
+
+                <button
+                    class="emergency-action"
+                    id="emergencyShareBtn"
+                >
+
+                    <span>
+                        📍
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Share My Location
+                        </strong>
+
+                        <small>
+                            Send your current location
+                        </small>
+
+                    </div>
+
+                </button>
+
+
+
+                <!-- Open Map -->
+
+                <button
+                    class="emergency-action"
+                    id="emergencyMapBtn"
+                >
+
+                    <span>
+                        🗺️
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Open My Location
+                        </strong>
+
+                        <small>
+                            View location on map
+                        </small>
+
+                    </div>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- Trusted Contacts -->
+
+            <div class="emergency-contacts-section">
+
+
+                <div class="emergency-section-title">
+
+
+                    <span>
+                        TRUSTED CONTACTS
+                    </span>
+
+
+                    <small>
+                        Quick access
+                    </small>
+
+
+                </div>
+
+
+                <div
+                    id="emergencyContactsList"
+                    class="emergency-contacts-list"
+                ></div>
+
+
+            </div>
+
+
+
+            <!-- Cancel Emergency -->
+
+            <button
+                class="cancel-emergency"
+                id="cancelEmergencyBtn"
+            >
+
+                Cancel Emergency Mode
+
+            </button>
+
+
+
+            <p class="emergency-note">
+
+                SafeLink does not replace official emergency services.
+                For immediate danger, contact emergency services directly.
+
+            </p>
+
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-card sos-card">
+    <div class="card-icon">🚨</div>
+    <h3>Emergency SOS</h3>
+    <p>Send an emergency alert immediately.</p>
+
+    <button class="sos-btn" onclick="triggerSOS()">
+        🚨 SEND SOS
+    </button>
+
+    <p id="sosStatus"></p>
+</div>
+
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+         
+         IMPORTANT:
+         This MUST be AFTER all HTML elements
+    =========================================== -->
+
+    <script src="js/app.js"></script>
+
+
+</body>
+
+</html>
