@@ -40,27 +40,24 @@
 
         <nav>
 
-            <a href="#home">Home</a>
+            <a href="#home">
+                Home
+            </a>
 
-            <a href="#contacts">Contacts</a>
+            <a href="#contacts">
+                Contacts
+            </a>
 
-            <a href="#services">Services</a>
+            <a href="#services">
+                Services
+            </a>
 
-            <a href="#info">My Information</a>
-            <a href="profile.html">🛡️ Safety Profile</a>
-          
+            <a href="#info">
+                My Information
+            </a>
 
         </nav>
 
-
-        <button
-            class="nav-emergency"
-            id="navEmergencyBtn"
-        >
-
-            🚨 Emergency
-
-        </button>
 
     </header>
 
@@ -86,9 +83,7 @@
 
 
                 <span class="status-badge">
-
                     ● Safety System Active
-
                 </span>
 
 
@@ -113,12 +108,16 @@
                 <div class="hero-buttons">
 
 
+                    <!-- MAIN EMERGENCY BUTTON -->
+
                     <button
                         class="emergency-btn"
                         id="emergencyBtn"
                     >
 
-                        <span>🚨</span>
+                        <span>
+                            🚨
+                        </span>
 
                         <div>
 
@@ -134,6 +133,8 @@
 
                     </button>
 
+
+                    <!-- LOCATION BUTTON -->
 
                     <button
                         class="location-btn"
@@ -152,7 +153,7 @@
 
 
 
-            <!-- Safety Card -->
+            <!-- SAFETY CARD -->
 
             <div class="safety-card">
 
@@ -228,55 +229,34 @@
             <div class="quick-grid">
 
 
-                <div
-                    class="action-card"
-                    id="callPolice"
+                <!-- CALL EMERGENCY -->
+
+                <a
+                    href="tel:112"
+                    class="action-card quick-action-link"
                 >
 
                     <div class="action-icon">
-                        🚔
+                        📞
                     </div>
 
                     <h3>
-                        Police
+                        Call Emergency
                     </h3>
 
                     <p>
-                        Contact emergency police services
+                        Connect with emergency services
                     </p>
 
                     <span class="action-arrow">
                         →
                     </span>
 
-                </div>
+                </a>
 
 
 
-                <div
-                    class="action-card"
-                    id="callAmbulance"
-                >
-
-                    <div class="action-icon">
-                        🚑
-                    </div>
-
-                    <h3>
-                        Ambulance
-                    </h3>
-
-                    <p>
-                        Get immediate medical assistance
-                    </p>
-
-                    <span class="action-arrow">
-                        →
-                    </span>
-
-                </div>
-
-
+                <!-- SHARE LOCATION -->
 
                 <div
                     class="action-card"
@@ -303,6 +283,8 @@
 
 
 
+                <!-- OPEN MAP -->
+
                 <div
                     class="action-card"
                     id="openMap"
@@ -325,6 +307,33 @@
                     </span>
 
                 </div>
+
+
+
+                <!-- SAFETY PROFILE -->
+
+                <a
+                    href="profile.html"
+                    class="action-card quick-action-link"
+                >
+
+                    <div class="action-icon">
+                        🛡️
+                    </div>
+
+                    <h3>
+                        Safety Profile
+                    </h3>
+
+                    <p>
+                        View and update your information
+                    </p>
+
+                    <span class="action-arrow">
+                        →
+                    </span>
+
+                </a>
 
 
             </div>
@@ -442,6 +451,8 @@
             <div class="services-grid">
 
 
+                <!-- POLICE -->
+
                 <div class="service-card">
 
                     <span>
@@ -468,6 +479,8 @@
 
 
 
+                <!-- AMBULANCE -->
+
                 <div class="service-card">
 
                     <span>
@@ -493,6 +506,8 @@
                 </div>
 
 
+
+                <!-- FIRE & RESCUE -->
 
                 <div class="service-card">
 
@@ -566,6 +581,8 @@
             <div class="info-card">
 
 
+                <!-- NAME -->
+
                 <div class="info-item">
 
                     <span>
@@ -588,6 +605,8 @@
 
 
 
+                <!-- BLOOD GROUP -->
+
                 <div class="info-item">
 
                     <span>
@@ -609,6 +628,8 @@
                 </div>
 
 
+
+                <!-- IMPORTANT INFORMATION -->
 
                 <div class="info-item">
 
@@ -755,9 +776,6 @@
 
     <!-- ==========================================
          EMERGENCY MODE
-         
-         IMPORTANT:
-         This MUST appear BEFORE app.js
     =========================================== -->
 
     <div
@@ -769,31 +787,25 @@
         <div class="emergency-panel">
 
 
-            <!-- Emergency Header -->
+            <!-- EMERGENCY HEADER -->
 
             <div class="emergency-header">
 
 
                 <div class="emergency-warning">
-
                     🚨
-
                 </div>
 
 
                 <div>
 
                     <span class="emergency-label">
-
                         EMERGENCY MODE ACTIVE
-
                     </span>
 
 
                     <h2>
-
                         Stay calm. Get help.
-
                     </h2>
 
                 </div>
@@ -803,80 +815,127 @@
 
 
 
-            <!-- Location Status -->
+            <!-- ======================================
+                 SAFETY PROFILE SUMMARY
+            ======================================= -->
+
+            <div class="emergency-profile-summary">
+
+
+                <div class="emergency-section-title">
+
+                    <span>
+                        SAFETY INFORMATION
+                    </span>
+
+                    <small>
+                        Emergency ready
+                    </small>
+
+                </div>
+
+
+                <div class="emergency-profile-grid">
+
+
+                    <div class="emergency-profile-item">
+
+                        <span>
+                            👤
+                        </span>
+
+                        <div>
+
+                            <small>
+                                Name
+                            </small>
+
+                            <strong id="emergencyProfileName">
+                                Not added
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="emergency-profile-item">
+
+                        <span>
+                            🩸
+                        </span>
+
+                        <div>
+
+                            <small>
+                                Blood Group
+                            </small>
+
+                            <strong id="emergencyProfileBlood">
+                                Not added
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="emergency-profile-item">
+
+                        <span>
+                            ⚠️
+                        </span>
+
+                        <div>
+
+                            <small>
+                                Medical Information
+                            </small>
+
+                            <strong id="emergencyProfileMedical">
+                                Not added
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="emergency-profile-item">
+
+                        <span>
+                            💊
+                        </span>
+
+                        <div>
+
+                            <small>
+                                Allergies
+                            </small>
+
+                            <strong id="emergencyProfileAllergies">
+                                None added
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ======================================
+                 LOCATION STATUS
+            ======================================= -->
 
             <div class="emergency-status">
-                <!-- ==========================================
-     SAFETY PROFILE SUMMARY
-========================================== -->
-
-<div class="emergency-profile-summary">
-
-    <div class="emergency-section-title">
-        <span>SAFETY INFORMATION</span>
-        <small>Emergency ready</small>
-    </div>
-
-    <div class="emergency-profile-grid">
-
-        <div class="emergency-profile-item">
-
-            <span>👤</span>
-
-            <div>
-                <small>Name</small>
-                <strong id="emergencyProfileName">
-                    Not added
-                </strong>
-            </div>
-
-        </div>
-
-
-        <div class="emergency-profile-item">
-
-            <span>🩸</span>
-
-            <div>
-                <small>Blood Group</small>
-                <strong id="emergencyProfileBlood">
-                    Not added
-                </strong>
-            </div>
-
-        </div>
-
-
-        <div class="emergency-profile-item">
-
-            <span>⚠️</span>
-
-            <div>
-                <small>Medical Information</small>
-                <strong id="emergencyProfileMedical">
-                    Not added
-                </strong>
-            </div>
-
-        </div>
-
-
-        <div class="emergency-profile-item">
-
-            <span>💊</span>
-
-            <div>
-                <small>Allergies</small>
-                <strong id="emergencyProfileAllergies">
-                    None added
-                </strong>
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
 
 
                 <div class="emergency-pulse"></div>
@@ -902,12 +961,14 @@
 
 
 
-            <!-- Emergency Actions -->
+            <!-- ======================================
+                 EMERGENCY ACTIONS
+            ======================================= -->
 
             <div class="emergency-actions">
 
 
-                <!-- Call Emergency Services -->
+                <!-- CALL EMERGENCY -->
 
                 <a
                     href="tel:112"
@@ -935,7 +996,7 @@
 
 
 
-                <!-- Share Location -->
+                <!-- SHARE LOCATION -->
 
                 <button
                     class="emergency-action"
@@ -963,7 +1024,7 @@
 
 
 
-                <!-- Open Map -->
+                <!-- OPEN MAP -->
 
                 <button
                     class="emergency-action"
@@ -994,23 +1055,22 @@
 
 
 
-            <!-- Trusted Contacts -->
+            <!-- ======================================
+                 TRUSTED CONTACTS
+            ======================================= -->
 
             <div class="emergency-contacts-section">
 
 
                 <div class="emergency-section-title">
 
-
                     <span>
                         TRUSTED CONTACTS
                     </span>
 
-
                     <small>
                         Quick access
                     </small>
-
 
                 </div>
 
@@ -1025,7 +1085,7 @@
 
 
 
-            <!-- Cancel Emergency -->
+            <!-- CANCEL -->
 
             <button
                 class="cancel-emergency"
@@ -1050,25 +1110,12 @@
 
     </div>
 
-    <div class="dashboard-card sos-card">
-    <div class="card-icon">🚨</div>
-    <h3>Emergency SOS</h3>
-    <p>Send an emergency alert immediately.</p>
-
-    <button class="sos-btn" onclick="triggerSOS()">
-        🚨 SEND SOS
-    </button>
-
-    <p id="sosStatus"></p>
-</div>
-
 
 
     <!-- ==========================================
          JAVASCRIPT
          
-         IMPORTANT:
-         This MUST be AFTER all HTML elements
+         MUST BE LAST
     =========================================== -->
 
     <script src="js/app.js"></script>
