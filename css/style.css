@@ -401,6 +401,7 @@ nav a:hover {
 
 .action-arrow {
     position: absolute;
+
     right: 20px;
     bottom: 20px;
 
@@ -721,86 +722,6 @@ footer small {
 
 
 /* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 900px) {
-
-    nav {
-        display: none;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-        padding-top: 55px;
-    }
-
-    .quick-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .info-card {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-@media (max-width: 600px) {
-
-    .navbar {
-        padding: 0 20px;
-    }
-
-    .nav-emergency {
-        padding: 8px 10px;
-        font-size: 12px;
-    }
-
-    .hero {
-        padding: 50px 20px;
-    }
-
-    .hero h1 {
-        font-size: 45px;
-    }
-
-    .section {
-        padding: 55px 20px;
-    }
-
-    .section-heading {
-        align-items: flex-start;
-        gap: 15px;
-        flex-direction: column;
-    }
-
-    .quick-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-    }
-
-    .emergency-btn,
-    .location-btn {
-        width: 100%;
-        justify-content: center;
-    }
-
-    .safety-card {
-        padding: 30px 20px;
-    }
-
-    .empty-contacts {
-        padding: 30px 20px;
-    }
-}
-/* =========================
    CONTACT CARDS
 ========================= */
 
@@ -830,7 +751,6 @@ footer small {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
 }
 
-
 .contact-avatar {
     width: 52px;
     height: 52px;
@@ -853,11 +773,9 @@ footer small {
     flex-shrink: 0;
 }
 
-
 .contact-details {
     flex: 1;
 }
-
 
 .contact-details h3 {
     font-size: 16px;
@@ -865,13 +783,11 @@ footer small {
     margin-bottom: 2px;
 }
 
-
 .contact-details p {
     color: var(--muted);
 
     font-size: 13px;
 }
-
 
 .contact-actions {
     display: flex;
@@ -880,7 +796,6 @@ footer small {
 
     gap: 8px;
 }
-
 
 .call-btn {
     text-decoration: none;
@@ -897,7 +812,6 @@ footer small {
 
     font-weight: 700;
 }
-
 
 .delete-btn {
     width: 36px;
@@ -916,34 +830,11 @@ footer small {
     font-size: 15px;
 }
 
-
 .delete-btn:hover {
     background: #fee2e2;
 }
 
 
-@media (max-width: 600px) {
-
-    .contact-card {
-        padding: 15px;
-
-        gap: 12px;
-    }
-
-    .contact-avatar {
-        width: 45px;
-        height: 45px;
-    }
-
-    .contact-actions {
-        flex-direction: column;
-    }
-
-    .call-btn {
-        padding: 7px 10px;
-    }
-
-}
 /* ==========================================
    EMERGENCY MODE
 ========================================== */
@@ -967,11 +858,9 @@ footer small {
     overflow-y: auto;
 }
 
-
 .emergency-overlay.active {
     display: flex;
 }
-
 
 .emergency-panel {
     width: 100%;
@@ -990,7 +879,6 @@ footer small {
     animation: emergencyAppear 0.25s ease;
 }
 
-
 @keyframes emergencyAppear {
 
     from {
@@ -1005,7 +893,6 @@ footer small {
 
 }
 
-
 .emergency-header {
     display: flex;
 
@@ -1016,7 +903,6 @@ footer small {
     margin-bottom: 25px;
 }
 
-
 .emergency-warning {
     width: 65px;
     height: 65px;
@@ -1026,6 +912,7 @@ footer small {
     background: #fee2e2;
 
     display: flex;
+
     align-items: center;
     justify-content: center;
 
@@ -1033,7 +920,6 @@ footer small {
 
     flex-shrink: 0;
 }
-
 
 .emergency-label {
     color: var(--primary);
@@ -1045,13 +931,11 @@ footer small {
     letter-spacing: 1.5px;
 }
 
-
 .emergency-header h2 {
     font-size: 28px;
 
     margin-top: 3px;
 }
-
 
 .emergency-status {
     display: flex;
@@ -1071,7 +955,6 @@ footer small {
     margin-bottom: 25px;
 }
 
-
 .emergency-pulse {
     width: 12px;
     height: 12px;
@@ -1082,7 +965,6 @@ footer small {
 
     animation: pulse 1.3s infinite;
 }
-
 
 @keyframes pulse {
 
@@ -1100,13 +982,11 @@ footer small {
 
 }
 
-
 .emergency-status strong {
     display: block;
 
     font-size: 14px;
 }
-
 
 .emergency-status p {
     color: #15803d;
@@ -1124,7 +1004,6 @@ footer small {
 
     gap: 10px;
 }
-
 
 .emergency-action {
     width: 100%;
@@ -1154,13 +1033,11 @@ footer small {
     transition: 0.2s;
 }
 
-
 .emergency-action:hover {
     background: #f9fafb;
 
     border-color: #fecaca;
 }
-
 
 .emergency-action > span {
     width: 42px;
@@ -1178,22 +1055,18 @@ footer small {
     font-size: 20px;
 }
 
-
 .emergency-action div {
     flex: 1;
 }
-
 
 .emergency-action strong,
 .emergency-action small {
     display: block;
 }
 
-
 .emergency-action strong {
     font-size: 14px;
 }
-
 
 .emergency-action small {
     color: var(--muted);
@@ -1203,7 +1076,6 @@ footer small {
     margin-top: 2px;
 }
 
-
 .call-emergency {
     background: var(--primary);
 
@@ -1212,18 +1084,15 @@ footer small {
     color: white;
 }
 
-
 .call-emergency:hover {
     background: var(--primary-dark);
 
     border-color: var(--primary-dark);
 }
 
-
 .call-emergency > span {
     background: rgba(255, 255, 255, 0.15);
 }
-
 
 .call-emergency small {
     color: #fee2e2;
@@ -1236,7 +1105,6 @@ footer small {
     margin-top: 28px;
 }
 
-
 .emergency-section-title {
     display: flex;
 
@@ -1246,7 +1114,6 @@ footer small {
 
     margin-bottom: 12px;
 }
-
 
 .emergency-section-title span {
     font-size: 11px;
@@ -1258,20 +1125,17 @@ footer small {
     color: var(--muted);
 }
 
-
 .emergency-section-title small {
     color: var(--muted);
 
     font-size: 11px;
 }
 
-
 .emergency-contacts-list {
     display: grid;
 
     gap: 8px;
 }
-
 
 .emergency-contact {
     display: flex;
@@ -1286,7 +1150,6 @@ footer small {
 
     border-radius: 10px;
 }
-
 
 .emergency-contact-avatar {
     width: 38px;
@@ -1306,29 +1169,24 @@ footer small {
     font-weight: 800;
 }
 
-
 .emergency-contact-details {
     flex: 1;
 }
-
 
 .emergency-contact-details strong,
 .emergency-contact-details small {
     display: block;
 }
 
-
 .emergency-contact-details strong {
     font-size: 13px;
 }
-
 
 .emergency-contact-details small {
     color: var(--muted);
 
     font-size: 11px;
 }
-
 
 .emergency-contact-call {
     text-decoration: none;
@@ -1369,11 +1227,9 @@ footer small {
     font-weight: 700;
 }
 
-
 .cancel-emergency:hover {
     background: #f3f4f6;
 }
-
 
 .emergency-note {
     text-align: center;
@@ -1385,70 +1241,6 @@ footer small {
     margin-top: 15px;
 }
 
-
-/* Mobile */
-
-@media (max-width: 600px) {
-
-    .emergency-panel {
-        padding: 22px;
-
-        border-radius: 18px;
-    }
-
-    .emergency-header h2 {
-        font-size: 22px;
-    }
-
-    .emergency-warning {
-        width: 52px;
-        height: 52px;
-
-        font-size: 25px;
-    }
-
-}
-/* ==========================================
-   SAFETY PROFILE SUCCESS MESSAGE
-   ========================================== */
-
-.success-message {
-    display: none;
-    align-items: center;
-    gap: 12px;
-    margin-top: 20px;
-    padding: 16px 20px;
-    background: #ecfdf5;
-    border: 1px solid #86efac;
-    border-radius: 12px;
-    color: #166534;
-}
-
-.success-message.show {
-    display: flex;
-}
-
-.success-message > span {
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #16a34a;
-    color: white;
-    border-radius: 50%;
-    font-weight: bold;
-}
-
-.success-message strong {
-    display: block;
-    margin-bottom: 3px;
-}
-
-.success-message p {
-    margin: 0;
-    font-size: 13px;
-}
 
 /* ==========================================
    EMERGENCY PROFILE SUMMARY
@@ -1468,7 +1260,6 @@ footer small {
 
 }
 
-
 .emergency-profile-grid {
 
     display: grid;
@@ -1478,7 +1269,6 @@ footer small {
     gap: 10px;
 
 }
-
 
 .emergency-profile-item {
 
@@ -1498,17 +1288,14 @@ footer small {
 
 }
 
-
 .emergency-profile-item > span {
 
     width: 36px;
-
     height: 36px;
 
     display: flex;
 
     align-items: center;
-
     justify-content: center;
 
     background: #fee2e2;
@@ -1521,14 +1308,12 @@ footer small {
 
 }
 
-
 .emergency-profile-item small,
 .emergency-profile-item strong {
 
     display: block;
 
 }
-
 
 .emergency-profile-item small {
 
@@ -1537,7 +1322,6 @@ footer small {
     font-size: 10px;
 
 }
-
 
 .emergency-profile-item strong {
 
@@ -1548,39 +1332,328 @@ footer small {
 }
 
 
-@media (max-width: 600px) {
+/* ==========================================
+   SAFETY PROFILE - PROFESSIONAL UI
+========================================== */
 
-    .emergency-profile-grid {
+.profile-container {
+    width: 100%;
+    max-width: 900px;
 
+    margin: 0 auto;
+
+    padding: 60px 25px 80px;
+}
+
+.profile-header {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 35px;
+}
+
+.profile-icon {
+    width: 68px;
+    height: 68px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fee2e2;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 18px;
+
+    font-size: 31px;
+}
+
+.profile-header h1 {
+    font-size: 36px;
+
+    line-height: 1.2;
+
+    margin-bottom: 10px;
+
+    letter-spacing: -0.5px;
+}
+
+.profile-header p {
+    color: var(--muted);
+
+    font-size: 15px;
+
+    max-width: 620px;
+
+    margin: 0 auto;
+}
+
+.profile-form {
+    width: 100%;
+
+    background: white;
+
+    border: 1px solid var(--border);
+
+    border-radius: 22px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.07);
+}
+
+.form-section {
+    padding: 0 0 30px;
+
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.form-section:last-of-type {
+    margin-bottom: 0;
+}
+
+.form-section h2 {
+    font-size: 18px;
+
+    margin-bottom: 20px;
+
+    color: var(--dark);
+}
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.form-group {
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--text);
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: var(--dark);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9ca3af;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+
+    box-shadow:
+        0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+
+    min-height: 100px;
+}
+
+.form-section > .form-group + .form-group {
+    margin-top: 20px;
+}
+
+.form-actions {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding-top: 5px;
+}
+
+.form-actions .save-btn {
+    width: auto;
+
+    min-width: 210px;
+
+    margin-top: 0;
+
+    padding: 13px 24px;
+
+    border-radius: 10px;
+}
+
+.reset-btn {
+    min-width: 100px;
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--border);
+
+    background: white;
+
+    color: var(--text);
+
+    border-radius: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.reset-btn:hover {
+    background: #f9fafb;
+
+    border-color: #d1d5db;
+}
+
+.success-message {
+    width: 100%;
+
+    max-width: 900px;
+
+    margin: 20px auto 0;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 16px 20px;
+
+    background: #ecfdf5;
+
+    border: 1px solid #86efac;
+
+    border-radius: 12px;
+
+    color: #166534;
+}
+
+.success-message.show {
+    display: flex;
+}
+
+.success-message > span {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #16a34a;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+.success-message strong {
+    display: block;
+
+    margin-bottom: 3px;
+}
+
+.success-message p {
+    margin: 0;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
         grid-template-columns: 1fr;
 
+        padding-top: 55px;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
     }
 
 }
 
-/* ==========================================
-   SAFELINK - MOBILE RESPONSIVE DESIGN
-   ========================================== */
 
 @media (max-width: 768px) {
-
-    /* ---------- GENERAL ---------- */
 
     body {
         overflow-x: hidden;
     }
 
-    .container {
-        width: 92%;
-        max-width: 100%;
-        margin: auto;
-    }
-
-
-    /* ---------- NAVBAR ---------- */
-
     .navbar {
         padding: 12px 16px;
+
         flex-wrap: wrap;
     }
 
@@ -1590,39 +1663,24 @@ footer small {
 
     .navbar nav {
         width: 100%;
+
         margin-top: 10px;
+
         display: flex;
+
         justify-content: center;
+
         flex-wrap: wrap;
+
         gap: 8px;
     }
 
     .navbar nav a {
         font-size: 13px;
+
         padding: 7px 10px;
     }
 
-
-    /* ---------- HEADINGS ---------- */
-
-    h1 {
-        font-size: 28px;
-    }
-
-    h2 {
-        font-size: 23px;
-    }
-
-    h3 {
-        font-size: 18px;
-    }
-
-    p {
-        font-size: 14px;
-    }
-
-
-    /* ---------- DASHBOARD / HERO ---------- */
 
     .hero,
     .dashboard,
@@ -1631,23 +1689,21 @@ footer small {
     }
 
 
-    /* ---------- CARDS ---------- */
-
     .cards,
     .dashboard-grid,
     .features-grid,
     .stats-grid {
         grid-template-columns: 1fr !important;
+
         gap: 15px;
     }
 
     .card {
         width: 100%;
+
         box-sizing: border-box;
     }
 
-
-    /* ---------- BUTTONS ---------- */
 
     button,
     .btn,
@@ -1658,57 +1714,74 @@ footer small {
 
     .button-group {
         flex-direction: column;
+
         gap: 10px;
     }
 
 
-    /* ---------- CONTACT CARDS ---------- */
-
     .contact-card {
         flex-wrap: wrap;
+
         gap: 12px;
+
         padding: 15px;
     }
 
     .contact-details {
         flex: 1;
+
         min-width: 120px;
     }
 
     .contact-actions {
         width: 100%;
+
         display: flex;
+
         justify-content: flex-end;
+
         gap: 8px;
     }
 
 
-    /* ---------- PROFILE ---------- */
-
-    .profile-card,
-    .safety-profile,
     .profile-container {
         width: 100%;
-        box-sizing: border-box;
-        padding: 20px;
+
+        padding: 45px 18px 60px;
     }
 
-    .form-group {
-        width: 100%;
+    .profile-header {
+        margin-bottom: 25px;
     }
 
-    input,
-    textarea,
-    select {
-        width: 100%;
-        box-sizing: border-box;
+    .profile-header h1 {
+        font-size: 29px;
     }
 
+    .profile-header p {
+        font-size: 14px;
+    }
 
-    /* ---------- EMERGENCY MODE ---------- */
+    .profile-form {
+        padding: 25px 20px;
+
+        border-radius: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .form-grid .form-group + .form-group {
+        margin-top: 20px;
+    }
+
 
     .emergency-overlay {
         padding: 15px;
+
         overflow-y: auto;
     }
 
@@ -1716,13 +1789,17 @@ footer small {
     .emergency-container,
     .emergency-card {
         width: 100%;
+
         max-width: 100%;
+
         box-sizing: border-box;
+
         margin: 10px auto;
     }
 
     .emergency-contact {
         flex-wrap: wrap;
+
         gap: 10px;
     }
 
@@ -1731,15 +1808,15 @@ footer small {
     }
 
 
-    /* ---------- LOCATION ---------- */
-
     .location-card {
         width: 100%;
+
         box-sizing: border-box;
     }
 
     .location-actions {
         flex-direction: column;
+
         gap: 10px;
     }
 
@@ -1748,41 +1825,154 @@ footer small {
     }
 
 
-    /* ---------- SOS BUTTON ---------- */
-
-    .sos-btn,
-    #sosBtn {
-        width: 100%;
-        max-width: 100%;
-    }
-
-
-    /* ---------- FOOTER ---------- */
-
     footer {
         padding: 20px 15px;
+
         text-align: center;
     }
 
 }
 
 
-/* ==========================================
-   SMALL MOBILE PHONES
-   ========================================== */
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 10px 12px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .section {
+        padding: 55px 20px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+    }
+
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .emergency-btn,
+    .location-btn {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .safety-card {
+        padding: 30px 20px;
+    }
+
+    .empty-contacts {
+        padding: 30px 20px;
+    }
+
+
+    .contact-card {
+        padding: 15px;
+    }
+
+    .contact-actions {
+        flex-direction: column;
+    }
+
+    .call-btn {
+        padding: 7px 10px;
+    }
+
+
+    .emergency-panel {
+        padding: 22px;
+
+        border-radius: 18px;
+    }
+
+    .emergency-header h2 {
+        font-size: 22px;
+    }
+
+    .emergency-warning {
+        width: 52px;
+        height: 52px;
+
+        font-size: 25px;
+    }
+
+    .emergency-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .profile-container {
+        padding: 35px 15px 50px;
+    }
+
+    .profile-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 27px;
+    }
+
+    .profile-header h1 {
+        font-size: 26px;
+    }
+
+    .profile-form {
+        padding: 22px 17px;
+    }
+
+    .form-section {
+        padding-bottom: 25px;
+
+        margin-bottom: 25px;
+    }
+
+    .form-section h2 {
+        font-size: 17px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .form-actions .save-btn,
+    .reset-btn {
+        width: 100%;
+
+        min-width: 0;
+    }
+
+}
+
 
 @media (max-width: 480px) {
 
-    .container {
-        width: 94%;
-    }
+    html,
+    body {
+        width: 100%;
 
-    h1 {
-        font-size: 24px;
-    }
+        max-width: 100%;
 
-    h2 {
-        font-size: 20px;
+        overflow-x: hidden;
     }
 
     .navbar {
@@ -1795,16 +1985,88 @@ footer small {
 
     .navbar nav a {
         font-size: 12px;
+
         padding: 6px 8px;
     }
 
-    button,
-    .btn,
-    .primary-btn,
-    .secondary-btn {
-        width: 100%;
-        padding: 11px;
+
+    .hero {
+        padding: 45px 20px;
     }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+
+    .profile-container {
+        width: 100%;
+
+        max-width: 100%;
+
+        padding-left: 12px;
+
+        padding-right: 12px;
+    }
+
+    .profile-form {
+        width: 100%;
+
+        padding: 20px 15px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 14px;
+
+        padding: 12px;
+    }
+
+
+    .emergency-overlay {
+        position: fixed;
+
+        inset: 0;
+
+        width: 100vw;
+
+        height: 100vh;
+
+        max-width: 100vw;
+
+        max-height: 100vh;
+
+        overflow-y: auto;
+
+        overflow-x: hidden;
+
+        z-index: 99999;
+
+        box-sizing: border-box;
+    }
+
+    .emergency-overlay .emergency-modal,
+    .emergency-overlay .emergency-container,
+    .emergency-overlay .emergency-card {
+        width: 92%;
+
+        max-width: 92%;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        box-sizing: border-box;
+    }
+
+    .emergency-overlay button,
+    .emergency-overlay a {
+        max-width: 100%;
+
+        box-sizing: border-box;
+    }
+
 
     .contact-card {
         padding: 12px;
@@ -1817,70 +2079,6 @@ footer small {
     .contact-actions a,
     .contact-actions button {
         flex: 1;
-    }
-
-}
-/* ==========================================
-   SAFELINK - PHONE FIX
-   ========================================== */
-
-@media (max-width: 480px) {
-
-    /* Prevent horizontal movement */
-    html,
-    body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
-
-    /* Keep normal page content inside screen */
-    .container {
-        width: 92%;
-        max-width: 92%;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    /* Safety Profile / cards */
-    .profile-card,
-    .safety-profile,
-    .profile-container,
-    .card {
-        max-width: 100%;
-        box-sizing: border-box;
-    }
-
-    /* Emergency overlay must cover the page */
-    #emergencyOverlay {
-        position: fixed;
-        inset: 0;
-        width: 100vw;
-        height: 100vh;
-        max-width: 100vw;
-        max-height: 100vh;
-        overflow-y: auto;
-        overflow-x: hidden;
-        z-index: 99999;
-        box-sizing: border-box;
-    }
-
-    /* Emergency content stays inside phone */
-    #emergencyOverlay .emergency-modal,
-    #emergencyOverlay .emergency-container,
-    #emergencyOverlay .emergency-card {
-        width: 92%;
-        max-width: 92%;
-        margin-left: auto;
-        margin-right: auto;
-        box-sizing: border-box;
-    }
-
-    /* Prevent buttons/cards from overflowing */
-    #emergencyOverlay button,
-    #emergencyOverlay a {
-        max-width: 100%;
-        box-sizing: border-box;
     }
 
 }

@@ -7,7 +7,6 @@
 // EMERGENCY CONTACT SYSTEM
 // ==========================================
 
-// Get HTML elements
 const contactModal = document.getElementById("contactModal");
 const addContactBtn = document.getElementById("addContactBtn");
 const addFirstContact = document.getElementById("addFirstContact");
@@ -110,7 +109,6 @@ if (contactForm) {
 
             event.preventDefault();
 
-
             const name =
                 document.getElementById("contactName").value.trim();
 
@@ -180,7 +178,6 @@ function displayContacts() {
     }
 
 
-    // No contacts
     if (emergencyContacts.length === 0) {
 
         contactsContainer.innerHTML = `
@@ -225,7 +222,6 @@ function displayContacts() {
     }
 
 
-    // Display contacts
     contactsContainer.innerHTML =
         emergencyContacts
             .map(function (contact) {
@@ -514,7 +510,6 @@ if (locationBtn) {
 }
 
 
-
 // ==========================================
 // OPEN GOOGLE MAPS
 // ==========================================
@@ -564,7 +559,6 @@ if (openMap) {
 }
 
 
-
 // ==========================================
 // SHARE LOCATION
 // ==========================================
@@ -596,7 +590,6 @@ async function shareCurrentLocation() {
         `My current location: ${mapURL}`;
 
 
-    // Web Share API
     if (navigator.share) {
 
         try {
@@ -626,7 +619,6 @@ async function shareCurrentLocation() {
 
     }
 
-    // Clipboard fallback
     else {
 
         try {
@@ -701,7 +693,6 @@ const emergencyContactsList =
     document.getElementById(
         "emergencyContactsList"
     );
-
 
 
 // ==========================================
@@ -798,7 +789,6 @@ function loadEmergencyProfile() {
 }
 
 
-
 // ==========================================
 // ACTIVATE EMERGENCY MODE
 // ==========================================
@@ -810,23 +800,17 @@ function activateEmergencyMode() {
     }
 
 
-    // Open emergency overlay
     emergencyOverlay.classList.add("active");
-
 
     document.body.style.overflow =
         "hidden";
 
 
-    // Load Safety Profile
     loadEmergencyProfile();
 
-
-    // Load trusted contacts
     loadEmergencyContacts();
 
 
-    // Location status
     if (emergencyLocationStatus) {
 
         emergencyLocationStatus.textContent =
@@ -835,11 +819,9 @@ function activateEmergencyMode() {
     }
 
 
-    // Detect location
     getUserLocationForEmergency();
 
 }
-
 
 
 // ==========================================
@@ -861,7 +843,6 @@ function closeEmergencyMode() {
         "";
 
 }
-
 
 
 // ==========================================
@@ -935,7 +916,6 @@ function getUserLocationForEmergency() {
 }
 
 
-
 // ==========================================
 // LOAD EMERGENCY CONTACTS
 // ==========================================
@@ -947,7 +927,6 @@ function loadEmergencyContacts() {
     }
 
 
-    // No contacts
     if (emergencyContacts.length === 0) {
 
         emergencyContactsList.innerHTML = `
@@ -978,7 +957,6 @@ function loadEmergencyContacts() {
     }
 
 
-    // Display contacts
     emergencyContactsList.innerHTML =
         emergencyContacts
             .map(function (contact) {
@@ -1022,7 +1000,6 @@ function loadEmergencyContacts() {
 }
 
 
-
 // ==========================================
 // EMERGENCY BUTTON EVENTS
 // ==========================================
@@ -1057,7 +1034,6 @@ if (cancelEmergencyBtn) {
 }
 
 
-
 // ==========================================
 // EMERGENCY SHARE
 // ==========================================
@@ -1072,7 +1048,6 @@ if (emergencyShareBtn) {
 }
 
 
-
 // ==========================================
 // EMERGENCY MAP
 // ==========================================
@@ -1085,46 +1060,6 @@ if (emergencyMapBtn) {
     );
 
 }
-
-
-
-// ==========================================
-// EMERGENCY SOS
-// ==========================================
-
-function triggerSOS() {
-
-    const confirmSOS =
-        confirm(
-            "🚨 EMERGENCY SOS\n\nAre you sure you want to activate Emergency Mode?"
-        );
-
-
-    if (!confirmSOS) {
-        return;
-    }
-
-
-    // Activate Emergency Mode
-    activateEmergencyMode();
-
-
-    // Update SOS status
-    const sosStatus =
-        document.getElementById(
-            "sosStatus"
-        );
-
-
-    if (sosStatus) {
-
-        sosStatus.textContent =
-            "🚨 Emergency Mode Activated";
-
-    }
-
-}
-
 
 
 // ==========================================
@@ -1209,13 +1144,11 @@ function loadDashboardProfile() {
 }
 
 
-
 // ==========================================
 // LOAD PROFILE WHEN DASHBOARD OPENS
 // ==========================================
 
 loadDashboardProfile();
-
 
 
 // ==========================================
